@@ -1,4 +1,4 @@
-# this is the coach copy of the Github Terraform actions lab
+# this is the coach copy of the DevOps Pipelines Terraform  lab adapted from https://github.com/waiholiu/actions-tf-demo
 
 
 
